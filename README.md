@@ -43,13 +43,4 @@ mvn clean javafx:run
 | Tabla con título y encabezados | «Socios registrados (n)» · Nombre · Apellidos · Cuota · Fecha de alta |
 | Mensaje de error reescrito | Caja roja encima del formulario: qué ha pasado y cómo solucionarlo |
 
-## Subir a GitHub
-
-```bash
-git init
-git add .
-git commit -m "Rediseño pantalla alta de socio GymFit"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/gymfit-rediseno.git
-git push -u origin main
-```
+Realizado por Jose Soto Mantegazza
