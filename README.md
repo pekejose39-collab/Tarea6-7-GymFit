@@ -71,7 +71,6 @@ Configuración en `distribucion/launch4j/gymfit-launch4j.xml`:
 | JRE → Min JRE version | **21** |
 | Version Info | 3.0 · GymFit Manager · Jose Soto Mantegazza |
 
-![Launch4j](capturas-distribucion/01-launch4j.png)
 
 ## 4. Instalador con Inno Setup
 
