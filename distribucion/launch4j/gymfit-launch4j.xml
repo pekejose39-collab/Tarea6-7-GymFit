@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Configuración de Launch4j para GymFit Manager 3.0
+  Ábrela en Launch4j con File > Open (o el icono de la carpeta) y pulsa "Build wrapper".
+  Las rutas son relativas a la carpeta de este archivo.
+-->
+<launch4jConfig>
+  <!-- Basic: archivo de salida, JAR e icono -->
+  <dontWrapJar>true</dontWrapJar>          <!-- el JAR va junto al .exe, no dentro -->
+  <headerType>gui</headerType>             <!-- Header: GUI (aplicación con ventana, sin consola) -->
+  <jar>GymFitManager.jar</jar>             <!-- ruta del JAR en tiempo de ejecución, al lado del .exe -->
+  <outfile>..\salida\GymFitManager.exe</outfile>
+  <errTitle>GymFit Manager</errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl>https://adoptium.net/es/temurin/releases/?version=21</downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon>..\icono\gymfit.ico</icon>
+
+  <!-- JRE: versión mínima de Java -->
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>true</requires64Bit>
+    <minVersion>21</minVersion>
+    <maxVersion></maxVersion>
+  </jre>
+
+  <!-- Version Info: datos que se ven en Propiedades > Detalles del .exe -->
+  <versionInfo>
+    <fileVersion>3.0.0.0</fileVersion>
+    <txtFileVersion>3.0</txtFileVersion>
+    <fileDescription>GymFit Manager - Alta de socios</fileDescription>
+    <copyright>Jose Soto Mantegazza 2026</copyright>
+    <productVersion>3.0.0.0</productVersion>
+    <txtProductVersion>3.0</txtProductVersion>
+    <productName>GymFit Manager</productName>
+    <companyName>GymFit</companyName>
+    <internalName>GymFitManager</internalName>
+    <originalFilename>GymFitManager.exe</originalFilename>
+    <language>ENGLISH_US</language>
+  </versionInfo>
+
+  <messages>
+    <jreNotFoundErr>GymFit Manager necesita Java 21 o superior. Se abrirá la página de descarga.</jreNotFoundErr>
+    <jreVersionErr>GymFit Manager necesita Java 21 o superior.</jreVersionErr>
+    <launcherErr>No se ha podido iniciar GymFit Manager.</launcherErr>
+  </messages>
+</launch4jConfig>

@@ -1,0 +1,19 @@
+target/
+.idea/
+*.iml
+out/
+.DS_Store
+
+# --- Distribución: nunca subir el keystore ni contraseñas ---
+*.jks
+*.keystore
+*.p12
+*.pfx
+*password*
+*contrasena*
+
+# Binarios generados: se suben a GitHub Releases, no al repositorio
+distribucion/salida/*.exe
+distribucion/instalador/*.exe
+distribucion/linux/*.deb
+distribucion/linux/gymfit-manager_*/

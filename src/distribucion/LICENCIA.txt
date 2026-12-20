@@ -1,0 +1,20 @@
+LICENCIA DE USO - GymFit Manager 3.0
+Copyright (c) 2026 Jose Soto Mantegazza
+
+Este programa es un prototipo realizado como práctica del módulo
+Desarrollo de Interfaces (2.º DAM).
+
+Se concede permiso para instalar y usar GymFit Manager en los
+ordenadores de recepción de la cadena GymFit con fines de prueba
+y formación.
+
+EL PROGRAMA SE ENTREGA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO.
+En esta versión los datos de los socios no se guardan al cerrar
+la aplicación. El autor no se hace responsable de la pérdida de
+datos ni de cualquier daño derivado de su uso.
+
+Requisitos: Windows 10/11 de 64 bits o Linux de 64 bits, y
+Java 21 (JRE) o superior.
+
+Al pulsar "Acepto el acuerdo" confirmas que has leído y aceptas
+estas condiciones.

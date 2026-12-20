@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=GymFit Manager
+Comment=Alta y gestión de socios del gimnasio GymFit
+Exec=gymfit-manager
+Icon=gymfit-manager
+Terminal=false
+Categories=Office;
